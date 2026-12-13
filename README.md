@@ -1,4 +1,6 @@
-# 04 · NestJS GraphQL Lab
+# NestJS GraphQL Lab
+
+[Engineering Lab](https://github.com/Maimai10808/engineering-lab) · BACKEND-04 · `backend-04-nestjs-graphql`
 
 用一个用户、资料、文章和标签的 API，完整练习 NestJS GraphQL 的七个阶段。从 Code First 的第一个查询出发，接入 PostgreSQL，逐步完成关联查询、数据写入、错误处理、JWT 鉴权、游标分页和批量加载。仓库当前是第七课完成版，可以直接启动、动手验证，也可以按提交顺序回看每一课。
 
@@ -6,7 +8,7 @@
 
 ## 1. 启动项目
 
-在 `04-nestjs-graphql-lab` 根目录执行。复验使用 Node.js 24、pnpm 12 和 PostgreSQL 17。以下命令在 Docker 中启动单独的演示库，并随机分配一个仅本机可访问的端口。
+在 `backend-04-nestjs-graphql` 根目录执行。复验使用 Node.js 24、pnpm 12 和 PostgreSQL 17。以下命令在 Docker 中启动单独的演示库，并随机分配一个仅本机可访问的端口。
 
 **终端 A** 启动数据库、运行迁移和种子，再启动 NestJS。
 
